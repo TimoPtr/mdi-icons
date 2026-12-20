@@ -5,7 +5,7 @@ android-minSdk-library = "21"
 # material3, used by the sample apps only, requires 23.
 android-minSdk-sample = "23"
 android-targetSdk = "37"
-androidx-activity = "1.13.0"
+androidx-activity = "1.13.1"
 androidx-compose = "1.12.1"
 androidxTestEspresso = "3.7.0"
 composeMultiplatform = "1.12.2"
