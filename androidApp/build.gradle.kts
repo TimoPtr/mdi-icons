@@ -21,7 +21,9 @@ dependencies {
 
 android {
     namespace = "io.github.timoptr.mdiicons"
-    compileSdk = libs.versions.android.compileSdk.get().toInt()
+    val compileSdkVersion = libs.versions.android.compileSdk.get()
+    compileSdk = compileSdkVersion.substringBefore(".").toInt()
+    compileSdkMinor = compileSdkVersion.substringAfter(".", "0").toInt()
 
     defaultConfig {
         applicationId = "io.github.timoptr.mdiicons"

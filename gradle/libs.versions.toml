@@ -1,21 +1,22 @@
 [versions]
 agp = "9.5.3"
-android-compileSdk = "37"
+# major.minor, split by the build scripts into compileSdk and its minor API level.
+android-compileSdk = "37.2"
 android-minSdk-library = "21"
-# material3, used by the sample apps only, requires 23.
-android-minSdk-sample = "23"
+# material3, used by the sample apps only, requires 24.
+android-minSdk-sample = "24"
 android-targetSdk = "37"
-androidx-activity = "1.13.0"
-androidx-compose = "1.12.1"
+androidx-activity = "1.13.1"
+androidx-compose = "1.13.1"
 androidxTestEspresso = "3.7.0"
-composeMultiplatform = "1.12.2"
+composeMultiplatform = "1.13.0"
 junit = "4.13.2"
-kotlin = "2.4.21"
-ktlint-plugin = "14.2.0"
+kotlin = "2.5.0"
+ktlint-plugin = "15.0.1"
 mavenPublish = "0.37.0"
-material3 = "1.9.0"
+material3 = "1.13.0"
 robolectric = "4.18.1"
-roborazzi = "1.79.0"
+roborazzi = "1.82.0"
 # renovate: datasource=npm depName=@mdi/svg
 mdi-svg = "7.4.47"
 

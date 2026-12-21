@@ -29,7 +29,14 @@ kotlin {
 
     android {
         namespace = "io.github.timoptr.mdiicons.shared"
-        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        // The KMP Android library DSL has no compileSdkMinor property, hence the block form.
+        val compileSdkVersion = libs.versions.android.compileSdk.get()
+        compileSdk {
+            version =
+                release(compileSdkVersion.substringBefore(".").toInt()) {
+                    minorApiLevel = compileSdkVersion.substringAfter(".", "0").toInt()
+                }
+        }
         minSdk = libs.versions.android.minSdk.library.get().toInt()
 
         compilerOptions {
