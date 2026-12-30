@@ -16,7 +16,7 @@ ktlint-plugin = "15.0.1"
 mavenPublish = "0.37.0"
 material3 = "1.13.0"
 robolectric = "4.18.1"
-roborazzi = "1.82.0"
+roborazzi = "1.84.0"
 # renovate: datasource=npm depName=@mdi/svg
 mdi-svg = "7.4.47"
 
